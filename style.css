@@ -373,9 +373,10 @@ h1, h2, h3, h4, .nav-logo {
     position: relative;
     overflow: hidden;
     box-shadow: 0 20px 40px rgba(0,0,0,0.5);
-    background-image: url('FOTOS/nueva foto perfil.jpg');
+    background-image: url('FOTOS/retrato-pablo-urbon.jpg');
     background-size: cover;
     background-position: center;
+    background-origin: border-box;
     transition: transform 0.5s ease;
 }
 
@@ -385,7 +386,7 @@ h1, h2, h3, h4, .nav-logo {
     bottom: 0;
     left: 0;
     width: 100%;
-    height: 40%;
+    height: 22%;
     background: linear-gradient(to top, var(--bg-color) 0%, transparent 100%);
     pointer-events: none;
 }
@@ -452,6 +453,10 @@ h1, h2, h3, h4, .nav-logo {
     
     .hero-description {
         margin: 0 auto 2.5rem;
+    }
+
+    .scroll-indicator {
+        display: none;
     }
 
     .glow-orb {
