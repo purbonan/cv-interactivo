@@ -371,7 +371,7 @@ footer { margin-top: 48px; padding-top: 14px; border-top: 1px solid var(--line-2
   </section>
 
   <footer>
-    <p>Proyecto personal sin ánimo de lucro, elaborado con datos públicos consultados el <span class="snap"></span>. Las probabilidades traducen las calificaciones de los analistas; no son un pronóstico propio.</p>
+    <p>Proyecto personal de <a href="https://pablourbon.com">Pablo Urbón</a>, sin ánimo de lucro, elaborado con datos públicos consultados el <span class="snap"></span>. Las probabilidades son una estimación propia a partir de las calificaciones de los analistas.</p>
     <p>Fuentes: calificaciones de cada analista e índice partidista de Cook recopilados en <a href="https://en.wikipedia.org/wiki/2026_United_States_elections" target="_blank" rel="noopener">Wikipedia</a> (CC BY-SA 4.0); encuestas, candidatos y carreras de <a href="https://github.com/ElectIndex/26_us_forecast_data" target="_blank" rel="noopener">ElectIndex</a>; recaudación y calendario de primarias de la <a href="https://www.fec.gov/" target="_blank" rel="noopener">Comisión Federal Electoral</a>; horarios de cierre de <a href="https://www.270towin.com/poll-closing-times/" target="_blank" rel="noopener">270toWin</a>. El detalle está en «Fuentes y método». Ante cualquier discrepancia, prevalece la fuente original.</p>
   </footer>
 </div>
@@ -600,7 +600,7 @@ function renderStory() {
   $('#headline').textContent = headline(H.p);
   $('#dek').textContent = `Este panel estima en un ${pc(H.p)} por ciento la probabilidad de que los demócratas ganen la Cámara de Representantes y en un ${pc(Se.p)} por ciento la de que ganen el Senado, a partir de las calificaciones de ${words(Object.keys(RATERS).length - 1)} analistas electorales.`;
   const days = DAYS > 1 ? `Faltan ${DAYS} días para la votación` : DAYS === 1 ? 'Falta un día para la votación' : DAYS === 0 ? 'Hoy se vota' : 'Votación celebrada el 3 de noviembre';
-  $('#byline').innerHTML = `<span>Datos del <b>${SNAP}</b></span><span>${days}</span>`;
+  $('#byline').innerHTML = `<span>Por <a href="https://pablourbon.com">Pablo Urbón</a></span><span>Datos del <b>${SNAP}</b></span><span>${days}</span>`;
 
   const hc = houseTally(cons), hs = sums(hc), sc = tally(SEN, cons), ss = sums(sc, C.senate.notUp), gc = tally(GOV, cons);
   const extra = [C.house.I ? `${words(C.house.I)} independiente${C.house.I > 1 ? 's' : ''}` : '', C.house.vacant ? `${words(C.house.vacant, true)} vacante${C.house.vacant > 1 ? 's' : ''}` : ''].filter(Boolean);

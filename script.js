@@ -40,8 +40,7 @@ document.addEventListener('DOMContentLoaded', () => {
        TYPEWRITER EFFECT
        ========================================= */
     const roles = [
-        "Comunicador",
-        "Periodista",
+        "Periodista de datos",
         "Redactor",
         "Locutor",
         "Fotógrafo"

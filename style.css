@@ -453,6 +453,13 @@ h1, h2, h3, h4, .nav-logo {
     .hero-description {
         margin: 0 auto 2.5rem;
     }
+
+    .glow-orb {
+        width: 75vw;
+        height: 75vw;
+        max-width: 400px;
+        max-height: 400px;
+    }
 }
 
 /* =========================================
@@ -660,6 +667,24 @@ h1, h2, h3, h4, .nav-logo {
     color: var(--text-secondary);
 }
 
+.edu-honor {
+    display: inline-block;
+    margin-top: 1rem;
+    padding: 0.5rem 1rem;
+    border: 1px solid var(--accent);
+    border-radius: 4px;
+    background: rgba(201, 168, 71, 0.1);
+    color: var(--accent);
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.timeline-desc a, .cert-box ul li a {
+    color: var(--accent);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
 .languages-certs {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
@@ -808,39 +833,22 @@ h1, h2, h3, h4, .nav-logo {
     left: 0;
     width: 100%;
     height: 100%;
-    background: linear-gradient(to top, rgba(5,5,8,0.95), rgba(5,5,8,0.4));
+    background: linear-gradient(to top, rgba(5,5,8,0.95), rgba(5,5,8,0.2));
     display: flex;
     flex-direction: column;
     justify-content: flex-end;
     padding: 2rem;
-    opacity: 0;
-    transition: opacity 0.4s ease;
     z-index: 1;
-}
-
-.project-card:hover .project-overlay {
-    opacity: 1;
 }
 
 .project-overlay h3 {
     font-size: 1.5rem;
     margin-bottom: 0.5rem;
-    transform: translateY(20px);
-    transition: transform 0.4s ease;
 }
 
 .project-overlay p {
     color: var(--text-secondary);
     margin-bottom: 1.5rem;
-    transform: translateY(20px);
-    transition: transform 0.4s ease 0.1s;
-}
-
-.project-card:hover .project-overlay h3,
-.project-card:hover .project-overlay p,
-.project-card:hover .project-overlay .project-btn,
-.project-card:hover .project-overlay .project-btn-static {
-    transform: translateY(0);
 }
 
 .project-btn {
@@ -853,8 +861,7 @@ h1, h2, h3, h4, .nav-logo {
     border-radius: 4px;
     font-weight: 600;
     width: max-content;
-    transform: translateY(20px);
-    transition: transform 0.4s ease 0.2s, background 0.3s;
+    transition: background 0.3s;
 }
 
 .project-btn:hover {
@@ -868,8 +875,6 @@ h1, h2, h3, h4, .nav-logo {
     padding: 0.6rem 1.2rem;
     border-radius: 4px;
     width: max-content;
-    transform: translateY(20px);
-    transition: transform 0.4s ease 0.2s;
 }
 
 /* =========================================
@@ -955,6 +960,7 @@ h1, h2, h3, h4, .nav-logo {
 }
 
 .footer-social a {
+    margin-left: 1rem;
     color: var(--text-secondary);
     font-size: 1.2rem;
     transition: var(--transition);
